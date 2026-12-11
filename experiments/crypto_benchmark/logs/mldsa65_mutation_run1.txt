@@ -1,0 +1,143 @@
+ML-DSA-65 benchmark
+Iterations: 1000
+Warm-up iterations per operation: 500
+Message size: 256 bytes
+Signature size: 3309 bytes
+
+Running benchmark operations...
+Generated 1000 independent random signature inputs.
+Prepared 6 signature mutation cases.
+valid_signature: ALL CHECKS PASSED
+modified_signature: ALL CHECKS PASSED
+modified_message: ALL CHECKS PASSED
+independent_random_signatures: ALL CHECKS PASSED
+mutation_offset_0: ALL CHECKS PASSED
+mutation_offset_1: ALL CHECKS PASSED
+mutation_offset_827: ALL CHECKS PASSED
+mutation_offset_1654: ALL CHECKS PASSED
+mutation_offset_3307: ALL CHECKS PASSED
+mutation_offset_3308: ALL CHECKS PASSED
+
+Correctness verification: ALL PASSED
+Tampered-message rejection: PASSED
+
+Raw verification samples saved.
+
+key_generation (1000 iterations)
+  Mean       : 137196.74 ns
+  Median     : 137105.50 ns
+  Std. dev.  : 1090.19 ns
+  P95        : 138782.00 ns
+  P99        : 140207.00 ns
+  Minimum    : 134567.00 ns
+  Maximum    : 150792.00 ns
+
+signing (1000 iterations)
+  Mean       : 673693.25 ns
+  Median     : 551864.00 ns
+  Std. dev.  : 484545.03 ns
+  P95        : 1698755.00 ns
+  P99        : 2444663.00 ns
+  Minimum    : 236737.00 ns
+  Maximum    : 4104143.00 ns
+
+original_valid_verification (1000 iterations)
+  Mean       : 129907.35 ns
+  Median     : 129844.50 ns
+  Std. dev.  : 785.67 ns
+  P95        : 131252.00 ns
+  P99        : 132021.00 ns
+  Minimum    : 128177.00 ns
+  Maximum    : 139707.00 ns
+
+valid_signature (1000 iterations)
+  Mean       : 129436.92 ns
+  Median     : 129306.00 ns
+  Std. dev.  : 907.99 ns
+  P95        : 131212.00 ns
+  P99        : 132104.00 ns
+  Minimum    : 127736.00 ns
+  Maximum    : 135157.00 ns
+
+modified_signature (1000 iterations)
+  Mean       : 129941.17 ns
+  Median     : 129828.50 ns
+  Std. dev.  : 874.51 ns
+  P95        : 131529.00 ns
+  P99        : 132432.00 ns
+  Minimum    : 128167.00 ns
+  Maximum    : 137564.00 ns
+
+modified_message (1000 iterations)
+  Mean       : 130171.17 ns
+  Median     : 129903.00 ns
+  Std. dev.  : 1702.66 ns
+  P95        : 132266.00 ns
+  P99        : 137812.00 ns
+  Minimum    : 127977.00 ns
+  Maximum    : 151510.00 ns
+
+random_signature (1000 iterations)
+  Mean       : 2151.77 ns
+  Median     : 2206.00 ns
+  Std. dev.  : 195.44 ns
+  P95        : 2238.00 ns
+  P99        : 2267.00 ns
+  Minimum    : 1830.00 ns
+  Maximum    : 4849.00 ns
+
+mutation_offset_0 (1000 iterations)
+  Mean       : 130010.63 ns
+  Median     : 129839.50 ns
+  Std. dev.  : 1000.15 ns
+  P95        : 131890.00 ns
+  P99        : 132981.00 ns
+  Minimum    : 128213.00 ns
+  Maximum    : 142000.00 ns
+
+mutation_offset_1 (1000 iterations)
+  Mean       : 129819.84 ns
+  Median     : 129644.50 ns
+  Std. dev.  : 916.62 ns
+  P95        : 131636.00 ns
+  P99        : 132772.00 ns
+  Minimum    : 128115.00 ns
+  Maximum    : 137581.00 ns
+
+mutation_offset_827 (1000 iterations)
+  Mean       : 130039.36 ns
+  Median     : 129913.00 ns
+  Std. dev.  : 950.86 ns
+  P95        : 131755.00 ns
+  P99        : 132848.00 ns
+  Minimum    : 127915.00 ns
+  Maximum    : 137729.00 ns
+
+mutation_offset_1654 (1000 iterations)
+  Mean       : 130005.82 ns
+  Median     : 129830.50 ns
+  Std. dev.  : 950.69 ns
+  P95        : 131953.00 ns
+  P99        : 132896.00 ns
+  Minimum    : 128105.00 ns
+  Maximum    : 136326.00 ns
+
+mutation_offset_3307 (1000 iterations)
+  Mean       : 2150.55 ns
+  Median     : 2217.00 ns
+  Std. dev.  : 162.49 ns
+  P95        : 2230.00 ns
+  P99        : 2240.00 ns
+  Minimum    : 1853.00 ns
+  Maximum    : 3542.00 ns
+
+mutation_offset_3308 (1000 iterations)
+  Mean       : 2220.90 ns
+  Median     : 2227.00 ns
+  Std. dev.  : 81.73 ns
+  P95        : 2236.00 ns
+  P99        : 2243.00 ns
+  Minimum    : 1859.00 ns
+  Maximum    : 3621.00 ns
+
+Verification summary saved.

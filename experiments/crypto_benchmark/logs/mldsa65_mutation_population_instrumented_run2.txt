@@ -1,0 +1,72 @@
+ML-DSA-65 multi-signature mutation population experiment
+Signatures/messages: 1000
+Mutation positions: 6
+Warm-up verification calls: 500
+Message size: 256 bytes
+
+Generating distinct messages and valid signatures...
+Generated and validated 1000 valid signatures.
+Prepared 6000 mutated signature inputs.
+
+Running warm-up verification calls...
+
+Measuring mutated-signature verification...
+
+All 6000 mutated-signature verifications were rejected as expected.
+
+mutation_offset_0 (1000 samples)
+  Mean       : 130290.55 ns
+  Median     : 130218.50 ns
+  Std. dev.  : 860.72 ns
+  P95        : 131995.00 ns
+  P99        : 132819.00 ns
+  Minimum    : 128122.00 ns
+  Maximum    : 136929.00 ns
+
+mutation_offset_1 (1000 samples)
+  Mean       : 130325.16 ns
+  Median     : 130214.50 ns
+  Std. dev.  : 947.08 ns
+  P95        : 131942.00 ns
+  P99        : 133331.00 ns
+  Minimum    : 128489.00 ns
+  Maximum    : 142067.00 ns
+
+mutation_offset_827 (1000 samples)
+  Mean       : 130252.48 ns
+  Median     : 130176.00 ns
+  Std. dev.  : 819.95 ns
+  P95        : 131891.00 ns
+  P99        : 132590.00 ns
+  Minimum    : 128154.00 ns
+  Maximum    : 136145.00 ns
+
+mutation_offset_1654 (1000 samples)
+  Mean       : 130281.86 ns
+  Median     : 130148.00 ns
+  Std. dev.  : 924.74 ns
+  P95        : 131931.00 ns
+  P99        : 132719.00 ns
+  Minimum    : 128181.00 ns
+  Maximum    : 141292.00 ns
+
+mutation_offset_3307 (1000 samples)
+  Mean       : 3276.17 ns
+  Median     : 2069.00 ns
+  Std. dev.  : 12132.00 ns
+  P95        : 2383.00 ns
+  P99        : 4075.00 ns
+  Minimum    : 1882.00 ns
+  Maximum    : 132623.00 ns
+
+mutation_offset_3308 (1000 samples)
+  Mean       : 2274.81 ns
+  Median     : 2221.50 ns
+  Std. dev.  : 4046.04 ns
+  P95        : 2388.00 ns
+  P99        : 2511.00 ns
+  Minimum    : 1885.00 ns
+  Maximum    : 129966.00 ns
+
+Raw samples: results/mldsa65_mutation_population_instrumented_raw.csv
+Summary:     results/mldsa65_mutation_population_instrumented_summary.csv

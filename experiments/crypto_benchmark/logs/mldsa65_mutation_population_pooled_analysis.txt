@@ -1,0 +1,112 @@
+DATA VALIDATION
+Total rows: 18000
+Expected rows: 18000
+Runs: 3
+All six offsets contain 1000 samples per run.
+All input files passed validation.
+
+POOLED LATENCY STATISTICS
+  Offset      N     Mean us   Median us       SD us     P95 us     P99 us     Min us     Max us
+       0   3000    130.3463    130.2475      1.7316   131.8610   132.6390   128.1220   212.8850
+       1   3000    130.3552    130.2300      1.8976   131.8880   132.9940   127.9850   215.8540
+     827   3000    130.3324    130.2015      2.1145   131.8950   132.6670   128.1540   234.1180
+    1654   3000    130.3837    130.2100      2.3363   131.8860   133.4810   128.1810   214.6810
+    3307   3000      3.3142      2.0350     12.3288     2.3860     4.0750     1.8750   134.8840
+    3308   3000      2.2366      2.2460      3.3358     2.3910     2.4940     1.8760   132.3710
+
+HINT-DECODING CLASSIFICATION COUNTS
+
+Offset 0:
+  HINT_VALID: 3000
+
+Offset 1:
+  HINT_VALID: 3000
+
+Offset 827:
+  HINT_VALID: 3000
+
+Offset 1654:
+  HINT_VALID: 3000
+
+Offset 3307:
+  HINT_INVALID_COUNT_DECREASE: 2
+  HINT_INVALID_POSITION_ORDER: 2970
+  HINT_VALID: 28
+
+Offset 3308:
+  HINT_INVALID_COUNT_DECREASE: 1
+  HINT_INVALID_PADDING: 1478
+  HINT_INVALID_POSITION_ORDER: 1519
+  HINT_VALID: 2
+
+SLOW SAMPLES (> 10000 ns)
+Total: 12030
+  Offset 0: 3000
+  Offset 1: 3000
+  Offset 827: 3000
+  Offset 1654: 3000
+  Offset 3307: 28
+  Offset 3308: 2
+
+SLOW FINAL-COUNT CASES
+Run=1 Signature=145 Offset=3307 Status=HINT_VALID Latency=130256.00 ns OriginalCount=050b1016161f MutatedCount=050b1016171f
+Run=1 Signature=203 Offset=3307 Status=HINT_VALID Latency=129814.00 ns OriginalCount=050a0c121215 MutatedCount=050a0c121315
+Run=1 Signature=253 Offset=3307 Status=HINT_VALID Latency=129466.00 ns OriginalCount=070e171f2024 MutatedCount=070e171f2124
+Run=1 Signature=302 Offset=3307 Status=HINT_VALID Latency=128946.00 ns OriginalCount=04070c0e1318 MutatedCount=04070c0e1218
+Run=1 Signature=501 Offset=3307 Status=HINT_VALID Latency=129876.00 ns OriginalCount=050e151a1b21 MutatedCount=050e151a1a21
+Run=1 Signature=558 Offset=3307 Status=HINT_VALID Latency=130232.00 ns OriginalCount=090e131e2326 MutatedCount=090e131e2226
+Run=1 Signature=565 Offset=3307 Status=HINT_VALID Latency=129391.00 ns OriginalCount=0a0d1214191b MutatedCount=0a0d1214181b
+Run=1 Signature=639 Offset=3307 Status=HINT_VALID Latency=129925.00 ns OriginalCount=060f1416181a MutatedCount=060f1416191a
+Run=1 Signature=682 Offset=3307 Status=HINT_VALID Latency=129635.00 ns OriginalCount=070b1015191a MutatedCount=070b1015181a
+Run=1 Signature=714 Offset=3307 Status=HINT_VALID Latency=130553.00 ns OriginalCount=08141d252729 MutatedCount=08141d252629
+Run=1 Signature=841 Offset=3307 Status=HINT_VALID Latency=130396.00 ns OriginalCount=060f16191b21 MutatedCount=060f16191a21
+Run=2 Signature=88 Offset=3307 Status=HINT_VALID Latency=129023.00 ns OriginalCount=060c171a1d1e MutatedCount=060c171a1c1e
+Run=2 Signature=135 Offset=3308 Status=HINT_VALID Latency=129966.00 ns OriginalCount=0b12191e2626 MutatedCount=0b12191e2627
+Run=2 Signature=204 Offset=3307 Status=HINT_VALID Latency=129524.00 ns OriginalCount=0a0f14171821 MutatedCount=0a0f14171921
+Run=2 Signature=291 Offset=3307 Status=HINT_VALID Latency=132623.00 ns OriginalCount=050b0e13181f MutatedCount=050b0e13191f
+Run=2 Signature=331 Offset=3307 Status=HINT_VALID Latency=130640.00 ns OriginalCount=0710161c2126 MutatedCount=0710161c2026
+Run=2 Signature=531 Offset=3307 Status=HINT_VALID Latency=130248.00 ns OriginalCount=09141a1e2028 MutatedCount=09141a1e2128
+Run=2 Signature=583 Offset=3307 Status=HINT_VALID Latency=130439.00 ns OriginalCount=030b151a2023 MutatedCount=030b151a2123
+Run=2 Signature=712 Offset=3307 Status=HINT_VALID Latency=131892.00 ns OriginalCount=060f13191b23 MutatedCount=060f13191a23
+Run=2 Signature=881 Offset=3307 Status=HINT_VALID Latency=130183.00 ns OriginalCount=050c14171b1b MutatedCount=050c14171a1b
+Run=2 Signature=930 Offset=3307 Status=HINT_VALID Latency=129930.00 ns OriginalCount=030b0f13191a MutatedCount=030b0f13181a
+Run=3 Signature=31 Offset=3308 Status=HINT_VALID Latency=132371.00 ns OriginalCount=060c141d2424 MutatedCount=060c141d2425
+Run=3 Signature=71 Offset=3307 Status=HINT_VALID Latency=130808.00 ns OriginalCount=020a0e1a1a23 MutatedCount=020a0e1a1b23
+Run=3 Signature=493 Offset=3307 Status=HINT_VALID Latency=129811.00 ns OriginalCount=00060f101018 MutatedCount=00060f101118
+Run=3 Signature=640 Offset=3307 Status=HINT_VALID Latency=130044.00 ns OriginalCount=070b10171c1f MutatedCount=070b10171d1f
+Run=3 Signature=661 Offset=3307 Status=HINT_VALID Latency=128641.00 ns OriginalCount=071018202125 MutatedCount=071018202025
+Run=3 Signature=741 Offset=3307 Status=HINT_VALID Latency=129878.00 ns OriginalCount=02050b101215 MutatedCount=02050b101315
+Run=3 Signature=908 Offset=3307 Status=HINT_VALID Latency=134884.00 ns OriginalCount=0d121b26282e MutatedCount=0d121b26292e
+Run=3 Signature=915 Offset=3307 Status=HINT_VALID Latency=129980.00 ns OriginalCount=07080e11121b MutatedCount=07080e11131b
+Run=3 Signature=932 Offset=3307 Status=HINT_VALID Latency=131105.00 ns OriginalCount=0912191f2123 MutatedCount=0912191f2023
+
+RUN-LEVEL MEANS (microseconds)
+
+Run 1:
+  Offset 0: mean=130.3342, median=130.2835
+  Offset 1: mean=130.3010, median=130.2615
+  Offset 827: mean=130.2958, median=130.2130
+  Offset 1654: mean=130.3025, median=130.2400
+  Offset 3307: mean=3.5247, median=2.0450
+  Offset 3308: mean=2.1591, median=2.2520
+
+Run 2:
+  Offset 0: mean=130.2905, median=130.2185
+  Offset 1: mean=130.3252, median=130.2145
+  Offset 827: mean=130.2525, median=130.1760
+  Offset 1654: mean=130.2819, median=130.1480
+  Offset 3307: mean=3.2762, median=2.0690
+  Offset 3308: mean=2.2748, median=2.2215
+
+Run 3:
+  Offset 0: mean=130.4142, median=130.2560
+  Offset 1: mean=130.4394, median=130.2100
+  Offset 827: mean=130.4489, median=130.2135
+  Offset 1654: mean=130.5667, median=130.2390
+  Offset 3307: mean=3.1418, median=2.0180
+  Offset 3308: mean=2.2760, median=2.2180
+
+OUTPUT FILES
+results/mldsa65_mutation_population_pooled_raw.csv
+results/mldsa65_mutation_population_pooled_summary.csv
+results/mldsa65_mutation_population_slow_cases.csv

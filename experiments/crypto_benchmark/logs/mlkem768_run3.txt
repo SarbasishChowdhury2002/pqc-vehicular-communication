@@ -1,0 +1,38 @@
+ML-KEM-768 benchmark
+Iterations: 10000
+Warm-up iterations per operation: 500
+Ciphertext size: 1088 bytes
+Shared-secret size: 32 bytes
+
+Running benchmark operations...
+
+Correctness verification: ALL PASSED
+
+key_generation (10000 iterations)
+  Mean       : 28139.71 ns
+  Median     : 28049.00 ns
+  Std. dev.  : 650.47 ns
+  P95        : 28748.00 ns
+  P99        : 30253.00 ns
+  Minimum    : 27179.00 ns
+  Maximum    : 43248.00 ns
+
+encapsulation (10000 iterations)
+  Mean       : 15917.17 ns
+  Median     : 15868.00 ns
+  Std. dev.  : 443.52 ns
+  P95        : 15958.00 ns
+  P99        : 18086.00 ns
+  Minimum    : 15671.00 ns
+  Maximum    : 26815.00 ns
+
+decapsulation (10000 iterations)
+  Mean       : 25078.63 ns
+  Median     : 25010.00 ns
+  Std. dev.  : 400.89 ns
+  P95        : 25307.00 ns
+  P99        : 27075.00 ns
+  Minimum    : 24689.00 ns
+  Maximum    : 33508.00 ns
+
+CSV saved to results/mlkem768_latency_refined.csv

@@ -1,0 +1,13 @@
+LATENCY CONDITIONED ON HINT CLASSIFICATION
+  Offset Classification                        N    Mean us  Median us      SD us     P95 us    >10us
+       0 HINT_VALID                         3000    130.346    130.248      1.732    131.861     3000
+       1 HINT_VALID                         3000    130.355    130.230      1.898    131.888     3000
+     827 HINT_VALID                         3000    130.332    130.202      2.115    131.895     3000
+    1654 HINT_VALID                         3000    130.384    130.210      2.336    131.886     3000
+    3307 HINT_INVALID_COUNT_DECREASE           2      2.175      2.175      0.306      1.959        0
+    3307 HINT_INVALID_POSITION_ORDER        2970      2.118      2.032      0.191      2.378        0
+    3307 HINT_VALID                           28    130.291    130.012      1.219    131.892       28
+    3308 HINT_INVALID_COUNT_DECREASE           1      1.981      1.981      0.000      1.981        0
+    3308 HINT_INVALID_PADDING               1478      2.158      2.255      0.173      2.399        0
+    3308 HINT_INVALID_POSITION_ORDER        1519      2.144      2.196      0.191      2.384        0
+    3308 HINT_VALID                            2    131.168    131.168      1.701    129.966        2

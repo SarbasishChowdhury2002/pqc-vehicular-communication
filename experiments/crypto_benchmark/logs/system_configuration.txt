@@ -1,0 +1,15 @@
+2026-12-07T16:49:15+05:30
+Linux cse-HP-Elite-Tower-800-G9-Desktop-PC 6.8.0-90-generic #91~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 15:20:45 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                               28
+On-line CPU(s) list:                  0-27
+Model name:                           Intel(R) Core(TM) i7-14700
+Thread(s) per core:                   2
+Core(s) per socket:                   20
+Socket(s):                            1
+NUMA node0 CPU(s):                    0-27
+Governor:
+powersave
+Frequency driver:
+intel_pstate
+EPP:
+balance_performance

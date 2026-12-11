@@ -1,0 +1,40 @@
+ML-DSA-65 benchmark
+Iterations: 1000
+Warm-up iterations per operation: 500
+Message size: 256 bytes
+Signature size: 3309 bytes
+
+Running benchmark operations...
+
+Correctness verification: ALL PASSED
+Tampered-message rejection: PASSED
+Raw samples saved to results/mldsa65_raw_samples.csv
+
+key_generation (1000 iterations)
+  Mean       : 137147.87 ns
+  Median     : 137038.50 ns
+  Std. dev.  : 1120.59 ns
+  P95        : 138655.00 ns
+  P99        : 140150.00 ns
+  Minimum    : 134686.00 ns
+  Maximum    : 157989.00 ns
+
+signing (1000 iterations)
+  Mean       : 698223.67 ns
+  Median     : 551939.00 ns
+  Std. dev.  : 505973.94 ns
+  P95        : 1712431.00 ns
+  P99        : 2527624.00 ns
+  Minimum    : 235744.00 ns
+  Maximum    : 3367110.00 ns
+
+verification (1000 iterations)
+  Mean       : 129966.51 ns
+  Median     : 129903.50 ns
+  Std. dev.  : 713.21 ns
+  P95        : 131377.00 ns
+  P99        : 132037.00 ns
+  Minimum    : 128234.00 ns
+  Maximum    : 134585.00 ns
+
+CSV saved to results/mldsa65_latency_refined.csv

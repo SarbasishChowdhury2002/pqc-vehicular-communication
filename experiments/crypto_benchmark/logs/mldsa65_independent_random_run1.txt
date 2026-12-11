@@ -1,0 +1,82 @@
+ML-DSA-65 benchmark
+Iterations: 1000
+Warm-up iterations per operation: 500
+Message size: 256 bytes
+Signature size: 3309 bytes
+
+Running benchmark operations...
+Generated 1000 independent random signature inputs.
+valid_signature: ALL CHECKS PASSED
+modified_signature: ALL CHECKS PASSED
+modified_message: ALL CHECKS PASSED
+independent_random_signatures: ALL CHECKS PASSED
+
+Correctness verification: ALL PASSED
+Tampered-message rejection: PASSED
+
+Raw verification samples saved.
+
+key_generation (1000 iterations)
+  Mean       : 136993.29 ns
+  Median     : 136835.50 ns
+  Std. dev.  : 1147.75 ns
+  P95        : 139053.00 ns
+  P99        : 140973.00 ns
+  Minimum    : 134268.00 ns
+  Maximum    : 142765.00 ns
+
+signing (1000 iterations)
+  Mean       : 675906.97 ns
+  Median     : 551372.00 ns
+  Std. dev.  : 481631.64 ns
+  P95        : 1694593.00 ns
+  P99        : 2342066.00 ns
+  Minimum    : 235219.00 ns
+  Maximum    : 3999773.00 ns
+
+original_valid_verification (1000 iterations)
+  Mean       : 130197.14 ns
+  Median     : 130108.50 ns
+  Std. dev.  : 833.24 ns
+  P95        : 131570.00 ns
+  P99        : 132865.00 ns
+  Minimum    : 128342.00 ns
+  Maximum    : 139027.00 ns
+
+valid_signature (1000 iterations)
+  Mean       : 129873.31 ns
+  Median     : 129806.00 ns
+  Std. dev.  : 750.36 ns
+  P95        : 131311.00 ns
+  P99        : 132051.00 ns
+  Minimum    : 128383.00 ns
+  Maximum    : 135353.00 ns
+
+modified_signature (1000 iterations)
+  Mean       : 130273.44 ns
+  Median     : 130193.50 ns
+  Std. dev.  : 689.55 ns
+  P95        : 131708.00 ns
+  P99        : 132371.00 ns
+  Minimum    : 128559.00 ns
+  Maximum    : 134838.00 ns
+
+modified_message (1000 iterations)
+  Mean       : 130231.62 ns
+  Median     : 130146.00 ns
+  Std. dev.  : 715.68 ns
+  P95        : 131688.00 ns
+  P99        : 132193.00 ns
+  Minimum    : 128393.00 ns
+  Maximum    : 135302.00 ns
+
+random_signature (1000 iterations)
+  Mean       : 2100.62 ns
+  Median     : 2192.00 ns
+  Std. dev.  : 166.70 ns
+  P95        : 2239.00 ns
+  P99        : 2279.00 ns
+  Minimum    : 1815.00 ns
+  Maximum    : 4096.00 ns
+
+Verification summary saved.

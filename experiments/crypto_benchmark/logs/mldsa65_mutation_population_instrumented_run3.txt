@@ -1,0 +1,72 @@
+ML-DSA-65 multi-signature mutation population experiment
+Signatures/messages: 1000
+Mutation positions: 6
+Warm-up verification calls: 500
+Message size: 256 bytes
+
+Generating distinct messages and valid signatures...
+Generated and validated 1000 valid signatures.
+Prepared 6000 mutated signature inputs.
+
+Running warm-up verification calls...
+
+Measuring mutated-signature verification...
+
+All 6000 mutated-signature verifications were rejected as expected.
+
+mutation_offset_0 (1000 samples)
+  Mean       : 130414.19 ns
+  Median     : 130256.00 ns
+  Std. dev.  : 2724.58 ns
+  P95        : 131828.00 ns
+  P99        : 132760.00 ns
+  Minimum    : 128552.00 ns
+  Maximum    : 212885.00 ns
+
+mutation_offset_1 (1000 samples)
+  Mean       : 130439.39 ns
+  Median     : 130210.00 ns
+  Std. dev.  : 3058.19 ns
+  P95        : 131917.00 ns
+  P99        : 132994.00 ns
+  Minimum    : 127985.00 ns
+  Maximum    : 215854.00 ns
+
+mutation_offset_827 (1000 samples)
+  Mean       : 130448.85 ns
+  Median     : 130213.50 ns
+  Std. dev.  : 3459.51 ns
+  P95        : 131916.00 ns
+  P99        : 132977.00 ns
+  Minimum    : 128306.00 ns
+  Maximum    : 234118.00 ns
+
+mutation_offset_1654 (1000 samples)
+  Mean       : 130566.72 ns
+  Median     : 130239.00 ns
+  Std. dev.  : 3830.67 ns
+  P95        : 131943.00 ns
+  P99        : 135533.00 ns
+  Minimum    : 128307.00 ns
+  Maximum    : 214681.00 ns
+
+mutation_offset_3307 (1000 samples)
+  Mean       : 3141.81 ns
+  Median     : 2018.00 ns
+  Std. dev.  : 11458.48 ns
+  P95        : 2388.00 ns
+  P99        : 3723.00 ns
+  Minimum    : 1882.00 ns
+  Maximum    : 134884.00 ns
+
+mutation_offset_3308 (1000 samples)
+  Mean       : 2276.01 ns
+  Median     : 2218.00 ns
+  Std. dev.  : 4122.48 ns
+  P95        : 2394.00 ns
+  P99        : 2494.00 ns
+  Minimum    : 1880.00 ns
+  Maximum    : 132371.00 ns
+
+Raw samples: results/mldsa65_mutation_population_instrumented_raw.csv
+Summary:     results/mldsa65_mutation_population_instrumented_summary.csv
