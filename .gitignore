@@ -1,11 +1,10 @@
-# OpenSSL source, archives and build environment
+# OpenSSL source and build directory
 /tools/
-
-# Downloaded research papers
-/papers/
 
 # Compiled benchmark executables
 /experiments/crypto_benchmark/bin/
+
+experiments/receiver_load/bin/
 
 # Compiled objects and libraries
 *.o

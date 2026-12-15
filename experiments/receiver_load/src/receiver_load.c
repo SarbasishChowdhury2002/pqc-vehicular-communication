@@ -97,7 +97,7 @@ typedef struct {
     uint64_t dropped;
     uint64_t completed;
     uint64_t shutdown_discarded;
-    size_t backlog_at_shutdown;
+    size_t backlog_at_arrival_end;
     pthread_t worker;
     int cpu_id;
     EVP_PKEY *key;
@@ -743,7 +743,7 @@ static void print_summary(const Config *config, const Result *results,
            (double)completed_in_window / duration);
     printf("Warm-up queue drops (excluded from measured counters): %" PRIu64 "\n",
            warmup_drops);
-    printf("Queue backlog at shutdown: %zu\n", receiver->backlog_at_shutdown);
+    printf("Queued backlog at arrival-window end: %zu\n", receiver->backlog_at_arrival_end);
     printf("Shutdown-discarded queued messages: %" PRIu64 "\n",
            receiver->shutdown_discarded);
     printf("Unprocessed measured messages: %" PRIu64 "\n",
@@ -965,6 +965,23 @@ int main(int argc, char **argv)
     check_pthread(pthread_cond_init(&receiver.drained, NULL),
                   "pthread_cond_init drained");
 
+    /* Calibration: isolate producer from worker's physical core. */
+    cpu_set_t producer_cpuset;
+    CPU_ZERO(&producer_cpuset);
+    CPU_SET(10, &producer_cpuset);
+
+    int producer_affinity_rc = pthread_setaffinity_np(
+        pthread_self(), sizeof(producer_cpuset), &producer_cpuset);
+
+    if (producer_affinity_rc != 0) {
+        fprintf(stderr, "Could not pin producer to CPU 10: %s\\n",
+                strerror(producer_affinity_rc));
+        return EXIT_FAILURE;
+    }
+
+    printf("Producer CPU: 10 | Verification worker CPU: %d\\n",
+           config.cpu_id);
+
     int rc = pthread_create(&receiver.worker, NULL, verification_worker,
                             &receiver);
     check_pthread(rc, "pthread_create worker");
@@ -1019,6 +1036,11 @@ int main(int argc, char **argv)
        final scheduled packet arrives before its nominal end. */
     sleep_until_ns(receiver.measurement_end_ns);
 
+    /* Snapshot queued work at the end of the arrival window, before draining. */
+    check_pthread(pthread_mutex_lock(&receiver.mutex), "pthread_mutex_lock");
+    receiver.backlog_at_arrival_end = receiver.count;
+    check_pthread(pthread_mutex_unlock(&receiver.mutex), "pthread_mutex_unlock");
+
     wait_until_drained(&receiver);
 
     if (receiver.worker_cpu_valid) {
@@ -1028,7 +1050,6 @@ int main(int argc, char **argv)
     }
 
     check_pthread(pthread_mutex_lock(&receiver.mutex), "pthread_mutex_lock");
-    receiver.backlog_at_shutdown = receiver.count;
     receiver.stopping = 1;
     check_pthread(pthread_cond_broadcast(&receiver.not_empty),
                   "pthread_cond_broadcast");
