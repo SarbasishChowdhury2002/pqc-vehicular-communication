@@ -68,6 +68,7 @@ typedef struct Result {
     TrafficClass traffic_class;
     int64_t scheduled_arrival_ns;
     int64_t enqueue_attempt_ns;
+    int64_t enqueued_ns;
     int64_t dequeue_ns;
     int64_t verification_start_ns;
     int64_t verification_end_ns;
@@ -444,6 +445,7 @@ static void *verification_worker(void *arg)
             result->traffic_class = item.traffic_class;
             result->scheduled_arrival_ns = item.scheduled_arrival_ns;
             result->enqueue_attempt_ns = item.enqueue_attempt_ns;
+            result->enqueued_ns = item.enqueued_ns;
             result->dequeue_ns = dequeue_ns;
             result->verification_start_ns = verify_start_ns;
             result->verification_end_ns = verify_end_ns;
@@ -616,7 +618,7 @@ static void write_csv(const Config *config, const Result *results)
     }
 
     fprintf(fp, "run_id,scenario,sequence_id,traffic_class,"
-                "scheduled_arrival_ns,enqueue_attempt_ns,dequeue_ns,"
+                "scheduled_arrival_ns,enqueue_attempt_ns,enqueued_ns,dequeue_ns,"
                 "verification_start_ns,verification_end_ns,completion_ns,"
                 "queue_wait_ns,verification_latency_ns,service_time_ns,"
                 "expected_valid,actual_valid,status\n");
@@ -625,11 +627,11 @@ static void write_csv(const Config *config, const Result *results)
         const Result *r = &results[i];
         csv_write_quoted(fp, config->run_id);
         fprintf(fp, ",%s,%" PRIu64 ",%s,%" PRId64 ",%" PRId64 ","
-                    "%" PRId64 ",%" PRId64 ",%" PRId64 ",%" PRId64 ","
+                    "%" PRId64 ",%" PRId64 ",%" PRId64 ",%" PRId64 ",%" PRId64 ","
                     "%" PRIu64 ",%" PRIu64 ",%" PRIu64 ",%d,%d,%s\n",
                 scenario_name(config->scenario), r->sequence_id,
                 class_name(r->traffic_class), r->scheduled_arrival_ns,
-                r->enqueue_attempt_ns, r->dequeue_ns,
+                r->enqueue_attempt_ns, r->enqueued_ns, r->dequeue_ns,
                 r->verification_start_ns, r->verification_end_ns,
                 r->completion_ns, r->queue_wait_ns,
                 r->verification_latency_ns, r->service_time_ns,
