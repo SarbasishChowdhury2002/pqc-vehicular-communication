@@ -1,0 +1,19 @@
+ML-DSA-65 verification calibration
+OpenSSL: OpenSSL 3.5.9 29 Sep 2026
+CPU affinity: logical CPU 8
+Warm-up: 500 | measured: 1000 | input pool: 256
+
+Preparing and pre-validating 256 distinct mutated signatures...
+Input preparation and pre-validation passed.
+
+Each case creates and initializes a fresh EVP_MD_CTX outside the timed interval.
+Only EVP_DigestVerify() is timed. Invalid results are checked and the OpenSSL error queue is cleared outside timing.
+
+MAIN fixed / MONOTONIC_RAW         mean=   96.30 us median=   96.27 us p95=   97.36 us p99=   97.87 us min=   95.13 us max=   99.97 us
+MAIN fixed / MONOTONIC             mean=   96.65 us median=   96.40 us p95=   98.52 us p99=   99.22 us min=   95.00 us max=  100.63 us
+WORKER fixed / MONOTONIC_RAW       mean=   96.31 us median=   96.27 us p95=   97.37 us p99=   97.95 us min=   95.09 us max=  109.95 us
+WORKER fixed / MONOTONIC           mean=   96.48 us median=   96.35 us p95=   97.99 us p99=   98.81 us min=   94.97 us max=  100.12 us
+WORKER rotating / MONOTONIC_RAW    mean=   96.53 us median=   96.46 us p95=   97.76 us p99=   98.84 us min=   95.31 us max=  101.20 us
+WORKER rotating / MONOTONIC        mean=   97.31 us median=   96.89 us p95=   98.93 us p99=  100.18 us min=   95.33 us max=  114.76 us
+
+All calibration cases completed successfully.

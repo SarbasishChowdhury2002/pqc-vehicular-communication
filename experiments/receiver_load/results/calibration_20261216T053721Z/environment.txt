@@ -1,0 +1,104 @@
+2026-12-16T11:07:21+05:30
+f4578030b88ccae0634266faeb852ab597c57a36
+?? experiments/receiver_load/results/calibration_20261216T052801Z/receiver_load
+?? experiments/receiver_load/results/calibration_20261216T052801Z/verification_calibration
+?? experiments/receiver_load/results/calibration_20261216T053721Z/
+Linux cse-HP-Elite-Tower-800-G9-Desktop-PC 6.8.0-90-generic #91~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 15:20:45 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                         x86_64
+CPU op-mode(s):                       32-bit, 64-bit
+Address sizes:                        46 bits physical, 48 bits virtual
+Byte Order:                           Little Endian
+CPU(s):                               28
+On-line CPU(s) list:                  0-27
+Vendor ID:                            GenuineIntel
+Model name:                           Intel(R) Core(TM) i7-14700
+CPU family:                           6
+Model:                                183
+Thread(s) per core:                   2
+Core(s) per socket:                   20
+Socket(s):                            1
+Stepping:                             1
+CPU max MHz:                          5400.0000
+CPU min MHz:                          800.0000
+BogoMIPS:                             4224.00
+Flags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq tme rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities ibpb_exit_to_user
+Virtualization:                       VT-x
+L1d cache:                            768 KiB (20 instances)
+L1i cache:                            1 MiB (20 instances)
+L2 cache:                             28 MiB (11 instances)
+L3 cache:                             33 MiB (1 instance)
+NUMA node(s):                         1
+NUMA node0 CPU(s):                    0-27
+Vulnerability Gather data sampling:   Not affected
+Vulnerability Itlb multihit:          Not affected
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Not affected
+Vulnerability Reg file data sampling: Mitigation; Clear Register File
+Vulnerability Retbleed:               Not affected
+Vulnerability Spec rstack overflow:   Not affected
+Vulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S
+Vulnerability Srbds:                  Not affected
+Vulnerability Tsx async abort:        Not affected
+Vulnerability Vmscape:                Mitigation; IBPB before exit to userspace
+CPU CORE SOCKET ONLINE
+  0    0      0    yes
+  1    0      0    yes
+  2    1      0    yes
+  3    1      0    yes
+  4    2      0    yes
+  5    2      0    yes
+  6    3      0    yes
+  7    3      0    yes
+  8    4      0    yes
+  9    4      0    yes
+ 10    5      0    yes
+ 11    5      0    yes
+ 12    6      0    yes
+ 13    6      0    yes
+ 14    7      0    yes
+ 15    7      0    yes
+ 16    8      0    yes
+ 17    9      0    yes
+ 18   10      0    yes
+ 19   11      0    yes
+ 20   12      0    yes
+ 21   13      0    yes
+ 22   14      0    yes
+ 23   15      0    yes
+ 24   16      0    yes
+ 25   17      0    yes
+ 26   18      0    yes
+ 27   19      0    yes
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Cpus_allowed_list:	0-27
+/sys/devices/system/cpu/cpu8/topology/thread_siblings_list: 8-9
+/sys/devices/system/cpu/cpu8/cpufreq/scaling_governor: performance
+/sys/devices/system/cpu/cpu8/cpufreq/scaling_driver: intel_pstate
+/sys/devices/system/cpu/cpu8/cpufreq/energy_performance_preference: performance
+/sys/devices/system/cpu/cpu10/topology/thread_siblings_list: 10-11
+/sys/devices/system/cpu/cpu10/cpufreq/scaling_governor: performance
+/sys/devices/system/cpu/cpu10/cpufreq/scaling_driver: intel_pstate
+/sys/devices/system/cpu/cpu10/cpufreq/energy_performance_preference: performance
+b1c7edc0c4616f03c4d9a9a61496075370add1ad69bd44e1d8270389fff06391  /home/sarbasish/pqc-vehicular-communication/experiments/receiver_load/src/receiver_load.c
+c037fea9f28d900294968be281a70c51db9d68031bde865a298019d2c738e7c1  /home/sarbasish/pqc-vehicular-communication/experiments/receiver_load/src/verification_calibration.c
+ab5393617ef527bd9716906fd6f917f158462d585a55d853c9ea78b6853557df  /home/sarbasish/pqc-vehicular-communication/experiments/receiver_load/results/calibration_20261216T053721Z/receiver_load
+651bf13347b8ec11fc491111de3b5bef8fbff09e141ca725b564cf337b203e14  /home/sarbasish/pqc-vehicular-communication/experiments/receiver_load/results/calibration_20261216T053721Z/verification_calibration
+	linux-vdso.so.1 (0x00007ffda1fe9000)
+	libcrypto.so.3 => /home/sarbasish/pqc-vehicular-communication/tools/openssl/openssl-3.5.9/libcrypto.so.3 (0x000071993a600000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x000071993a519000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000071993a200000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x000071993ac52000)
+	/lib64/ld-linux-x86-64.so.2 (0x000071993ac8b000)
+	linux-vdso.so.1 (0x00007ffdc958f000)
+	libcrypto.so.3 => /home/sarbasish/pqc-vehicular-communication/tools/openssl/openssl-3.5.9/libcrypto.so.3 (0x00007d6594000000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007d6593c00000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007d6594784000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007d65947b8000)
