@@ -1,0 +1,30 @@
+ML-DSA-65 bounded receiver-load simulation
+OpenSSL: OpenSSL 3.5.9 29 Sep 2026
+Scenario: C3 | rate: 8000.00 msg/s | duration: 5.00 s
+Warm-up: 2.00 s | queue capacity: 1024 | worker CPU: 8
+Pre-generating cryptographic input pool...
+Input preparation and pre-validation passed: 256 input sets.
+Producer CPU: 10 | Verification worker CPU: 8\n
+===== RECEIVER LOAD SUMMARY =====
+Run ID: C3_8000_rep3
+Scenario: C3
+Requested arrival rate: 8000.00 messages/s
+Measurement duration: 5.000 s
+Scheduled offered messages: 40000
+Producer enqueue attempts within measurement window: 40000 (8000.00 attempts/s)
+Enqueued messages: 38949
+Queue overflow drops: 1051
+Completed messages: 38949
+Valid messages completed: 0
+Invalid messages completed: 38949
+Completions within arrival window: 37924
+Completion throughput within arrival window: 7584.80 messages/s
+Warm-up queue drops (excluded from measured counters): 0
+Queued backlog at arrival-window end: 1023
+Shutdown-discarded queued messages: 0
+Unprocessed measured messages: 0
+Queue wait: n=38949 mean=102979.82 us p95=134817.17 us
+Verification latency: n=38949 mean=130.71 us p95=132.05 us
+Service time: n=38949 mean=131.68 us p95=133.03 us
+Legitimate scheduled-arrival-to-completion response: n=0 (not available)
+Worker CPU time (measurement plus queue drain): 5134.385 ms
