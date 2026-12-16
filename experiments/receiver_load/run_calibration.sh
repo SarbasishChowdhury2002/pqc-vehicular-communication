@@ -5,8 +5,11 @@ root="$PWD"
 : "${OPENSSL_PREFIX:?Set OPENSSL_PREFIX to your OpenSSL 3.5 installation prefix}"
 lib="$OPENSSL_PREFIX/lib64"
 [[ -f "$lib/libcrypto.so" ]] || lib="$OPENSSL_PREFIX/lib"
+[[ -f "$lib/libcrypto.so" ]] || lib="$OPENSSL_PREFIX"
+export LD_LIBRARY_PATH="$lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 [[ -f "$lib/libcrypto.so" && -f "$OPENSSL_PREFIX/include/openssl/evp.h" ]] || { echo "OpenSSL headers or shared library missing" >&2; exit 1; }
 out="$root/experiments/receiver_load/results/calibration_$(date -u +%Y%m%dT%H%M%SZ)"
+mkdir -p "$(dirname "$out")"
 mkdir "$out"
 src="$root/experiments/receiver_load/src"
 for name in receiver_load verification_calibration; do
